@@ -1,6 +1,6 @@
 git init
 git add
-git commit im "upload my project"
+git commit -m "upload my project"
 git remote add origin "link"
 git branch
 git branch -M main
